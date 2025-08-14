@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-capstone = "E8XhUyCo2se6er2N3LuuKF4Z2DjsmdPnY4Nmx8HUBxRG"
+blockdotshop = "E8XhUyCo2se6er2N3LuuKF4Z2DjsmdPnY4Nmx8HUBxRG"
 
 [registry]
 url = "https://api.apr.dev"
